@@ -1,5 +1,5 @@
 
-- **`src/`** : inclut le document PDF de synthèse sur le calcul symbolique.  
+- **`src/`** : inclut , dans le dossier **calcul symbolique**le document PDF de synthèse sur le calcul symbolique ainsi qu'un notebook détaillé de tests pratiques , puis dans le dossier **fonctions de perte** un notebook du tpe fait  
 - **`doc/`** : contient trois fichiers `*.md` détaillant le parcours, les apports et les notes biographiques de chacun des trois étudiants.  
 
 ---
